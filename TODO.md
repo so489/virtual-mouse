@@ -1,0 +1,7 @@
+- [x] Add import for pyautogui in virtual_mouse.py
+- [x] Implement right-click gesture: thumb up and index down
+- [x] Implement screenshot gesture: all fingers up
+- [x] Implement refresh gesture: only ring finger up
+- [x] Add UI feedback for new modes
+- [x] Install dependencies
+- [x] Test the implementation
